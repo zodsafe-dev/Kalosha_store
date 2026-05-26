@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalosha Store | شحن الألعاب</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background-color: #121212; color: white; margin: 0; padding: 0; text-align: center; }
+        header { padding: 20px; background: #1e1e1e; border-bottom: 3px solid #ffcc00; }
+        h1 { color: #ffcc00; margin: 0; }
+        .container { padding: 20px; }
+        .card { background: #1e1e1e; border-radius: 10px; padding: 15px; margin: 10px; display: inline-block; width: 80%; max-width: 300px; border: 1px solid #333; }
+        .btn { background: #ffcc00; color: black; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; display: block; margin-top: 10px; }
+        .payment-methods { margin-top: 30px; font-size: 0.9em; color: #888; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Kalosha Store</h1>
+    <p>أسرع وأضمن شحن في مصر</p>
+</header>
+
+<div class="container">
+    <h2>شحن ببجي موبايل</h2>
+    <div class="card">
+        <h3>60 شدة</h3>
+        <p>السعر:50 جنيه</p>
+        <a href="https://wa.me/201XXXXXXXXXX?text=أريد شحن عرض 60 شدة من متجر كالوشا" class="btn">اطلب الآن عبر واتساب</a>
+    </div>
+
+    <h2>شحن فري فاير</h2>
+    <div class="card">
+        <h3>100 جوهرة</h3>
+        <p>السعر: 25 جنيه</p>
+        <a href="https://wa.me/201XXXXXXXXXX?text=أريد شحن عرض 100 جوهرة من متجر كالوشا" class="btn">اطلب الآن عبر واتساب</a>
+    </div>
+</div>
+
+<div class="payment-methods">
+    <p>طرق الدفع المتاحة: فودافون كاش - اتصالات كاش - انستاباي</p>
+</div>
+
+</body>
+</html>
